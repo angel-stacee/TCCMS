@@ -236,8 +236,8 @@ class AuthController extends Controller
         </div>';
 
         try {
-            $brevoKey = env('BREVO_API_KEY');
-            $resendKey = env('RESEND_API_KEY');
+            $brevoKey = config('services.brevo.key');
+            $resendKey = config('services.resend.key');
 
             if ($brevoKey) {
                 // Send via Brevo REST API over HTTPS (Port 443) - works seamlessly on Render!
