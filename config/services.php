@@ -2,6 +2,16 @@
 
 return [
 
+    'google' => [
+        'client_id' => env('GOOGLE_CLIENT_ID'),
+        'client_secret' => env('GOOGLE_CLIENT_SECRET'),
+        'redirect' => env('GOOGLE_REDIRECT_URI', 'https://api.tcc-clinic.cloud/api/auth/google/callback'),
+    ],
+
+    'brevo' => [
+        'key' => env('BREVO_API_KEY'),
+    ],
+
     'frontend' => [
         'url' => env('FRONTEND_URL', 'http://localhost:5173'),
     ],
