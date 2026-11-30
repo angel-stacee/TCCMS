@@ -12,6 +12,7 @@ use App\Http\Controllers\MedicineController;
 use App\Http\Controllers\AiChatbotController;
 use App\Http\Controllers\ReportController;
 use App\Http\Controllers\OrganizationController;
+use App\Http\Controllers\GoogleAuthController;
 
 Route::get('/organization', [OrganizationController::class, 'index']);
 
